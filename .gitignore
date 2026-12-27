@@ -1,0 +1,13 @@
+# Track numbered lessons and the files needed to run and document them.
+/*
+!/.gitignore
+!/lesson[0-9][0-9].py
+!/check_lessons.py
+!/requirements.txt
+!/.github/
+/.github/*
+!/.github/README.md
+!/.vscode/
+/.vscode/*
+!/.vscode/settings.json
+!/.vscode/tasks.json
